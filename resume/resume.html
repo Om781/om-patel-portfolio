@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Om Patel — Senior Software Engineer</title>
+    <!--
+      Source of public/resume.pdf. One column, system fonts, real text — ATS-friendly.
+      Keep employer names, titles and dates identical to the reference letters,
+      the site (src/data/content.js) and LinkedIn. Regenerate the PDF with the
+      command in README.md ("Regenerate the resume PDF and link-preview image").
+    -->
+    <style>
+      @page {
+        size: A4;
+        margin: 15mm 16mm 14mm;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+        font-size: 10.5pt;
+        line-height: 1.38;
+        color: #1a1a1a;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      header {
+        margin-bottom: 10pt;
+      }
+      h1 {
+        font-size: 21pt;
+        letter-spacing: 0.04em;
+        line-height: 1.1;
+      }
+      .headline {
+        font-size: 11.5pt;
+        font-weight: 600;
+        color: #0b6e4f;
+        margin-top: 2pt;
+      }
+      .contact {
+        font-size: 9.5pt;
+        color: #333;
+        margin-top: 4pt;
+      }
+      h2 {
+        font-size: 10.5pt;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #0b6e4f;
+        border-bottom: 1px solid #b9c9c2;
+        padding-bottom: 2pt;
+        margin: 11pt 0 5pt;
+      }
+      p + p {
+        margin-top: 3pt;
+      }
+      ul {
+        padding-left: 13pt;
+      }
+      li {
+        margin-top: 2pt;
+      }
+      .skills li {
+        list-style: none;
+        margin-left: -13pt;
+      }
+      .role {
+        break-inside: avoid;
+        margin-top: 8pt;
+      }
+      .role:first-of-type {
+        margin-top: 0;
+      }
+      .role-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12pt;
+        font-weight: 700;
+      }
+      .role-head .dates {
+        font-weight: 400;
+        white-space: nowrap;
+      }
+      .company {
+        font-style: italic;
+        color: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>OM PATEL</h1>
+      <div class="headline">Senior Software Engineer | Java · Spring Boot · Microservices · AWS</div>
+      <div class="contact">
+        Ahmedabad, India · Open to relocation · +91 63543 07757 ·
+        <a href="mailto:reach.ompatel@gmail.com">reach.ompatel@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/ompatel-swe/">linkedin.com/in/ompatel-swe</a> ·
+        <a href="https://github.com/Om781">github.com/Om781</a> ·
+        <a href="https://om781.github.io/om-patel-portfolio/">om781.github.io/om-patel-portfolio</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Senior software engineer with 4+ years designing and building Java and Spring Boot
+        microservices for enterprise products in digital identity, manufacturing, healthcare,
+        e-commerce and telecom. Particular depth in secure identity and access management with
+        Keycloak, OAuth2 and role-based authorisation, deployed on AWS. Currently a Senior Software
+        Developer at Mantra Smart Identity, building authentication for digital-identity platforms
+        and mentoring junior developers.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li><strong>Backend:</strong> Java (8+), Spring Boot, Spring Security, Spring MVC, Spring Data JPA, Hibernate, REST APIs, microservices, multithreading</li>
+        <li><strong>Identity and security:</strong> Keycloak, OAuth2 / OpenID Connect, JWT, role-based access control</li>
+        <li><strong>Cloud and DevOps:</strong> AWS (EC2, S3, RDS), AWS SDK v2, Docker, Kubernetes, Jenkins CI/CD, Maven, Git</li>
+        <li><strong>Data and messaging:</strong> MySQL, PostgreSQL, MongoDB, Apache Kafka, query optimisation, caching</li>
+        <li><strong>Quality:</strong> JUnit, Mockito, SonarQube, test-driven development, code review, Agile Scrum</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="role">
+        <div class="role-head">
+          <span>Senior Software Developer L1</span>
+          <span class="dates">Nov 2025 – Present</span>
+        </div>
+        <div class="company">Mantra Smart Identity Pvt Ltd</div>
+        <ul>
+          <li>Build and maintain secure enterprise applications in Java, Spring Boot and microservices for biometric and digital-identity products.</li>
+          <li>Implement identity and access management with Keycloak, OAuth2 and role-based authorisation.</li>
+          <li>Integrate digital-identity workflows and authentication modules, including liveness detection and anti-spoofing in biometric verification.</li>
+          <li>Migrated Amazon S3 integrations from AWS SDK v1 to v2, and tuned throughput with multithreading.</li>
+          <li>Resolve complex production issues through root-cause analysis and ship permanent fixes.</li>
+          <li>Mentor junior developers, lead code reviews and contribute to architecture and design discussions.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head">
+          <span>Software Engineer</span>
+          <span class="dates">Feb 2024 – Sep 2025</span>
+        </div>
+        <div class="company">Alticon Technologies Pvt Ltd (Raapyd)</div>
+        <ul>
+          <li>Built five enterprise products on Spring Boot microservices: Vendor Portal, CMMS, E-Catalog, Health Nexus and Commerce Portal.</li>
+          <li>Secured all five with Keycloak authentication and role-based access control.</li>
+          <li>Built file-management services on Amazon S3, with EC2 and RDS.</li>
+          <li>Cut E-Catalog API response times by about 25% through MySQL and PostgreSQL query tuning and caching.</li>
+          <li>Containerised services with Docker on Kubernetes and automated Jenkins CI/CD for zero-downtime releases.</li>
+          <li>Turned client and business-analyst requirements into technical designs in Agile Scrum, and supported deployments in production.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head">
+          <span>Java Software Engineer</span>
+          <span class="dates">Aug 2022 – Jan 2024</span>
+        </div>
+        <div class="company">Aividtechvision Pvt Ltd</div>
+        <ul>
+          <li>Built a B2B configure-price-quote (CPQ) portal with complex pricing workflows for an enterprise telecom client, using Spring Boot and MongoDB.</li>
+          <li>Implemented business logic with Spring Data JPA and Hibernate, and improved database query performance by about 30%.</li>
+          <li>Integrated Apache Kafka events between services, cutting data-sync delays from minutes to seconds.</li>
+          <li>Secured role-based APIs with JWT and Spring Security across five microservices.</li>
+          <li>Reached 94%+ unit-test coverage with JUnit and Mockito, and added SonarQube quality checks.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="role-head">
+        <span>B.Tech, Information Technology</span>
+        <span class="dates">2018 – 2022</span>
+      </div>
+      <div class="company">Birla Vishvakarma Mahavidyalaya, Gujarat Technological University</div>
+      <p>CPI 7.51/10, First Class with Distinction</p>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <p>English (professional working proficiency), Hindi, Gujarati</p>
+    </section>
+  </body>
+</html>
