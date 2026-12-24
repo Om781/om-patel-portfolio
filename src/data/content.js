@@ -290,9 +290,26 @@ export const projects = [
   }
 ];
 
-// Public code a reviewer can read. Empty until the public project ships;
-// nothing renders while it's empty.
-export const openSource = [];
+// Public code a reviewer can read. Each entry renders as a wide card at the
+// top of the Work section; nothing renders while the list is empty.
+export const openSource = [
+  {
+    name: "order-saga",
+    url: "https://github.com/Om781/order-saga",
+    year: "2026",
+    desc:
+      "An order service and an inventory service that agree on every order through a choreographed saga on Kafka, with no distributed transaction. Browsers sign in through a gateway acting as a backend for frontend (authorization code + PKCE, no tokens in the browser), and the services call each other with client-credentials tokens from Keycloak.",
+    flow: ["OrderPlaced", "StockReserved", "CONFIRMED"],
+    highlights: [
+      "Transactional outbox: no lost events, and orders are still accepted while Kafka is down",
+      "Idempotent consumers, retries with back-off and dead-letter topics",
+      "Stock that can't go negative, even with 20 buyers racing for 5 units",
+      "109 tests against real PostgreSQL, Kafka and Keycloak (Testcontainers); CI runs the whole stack"
+    ],
+    tags: ["Java 25", "Spring Boot 4", "Apache Kafka", "Keycloak", "PostgreSQL", "Testcontainers", "Docker"],
+    metric: "v1.0.0 · MIT"
+  }
+];
 
 export const education = {
   school: "Birla Vishvakarma Mahavidyalaya (BVM), Gujarat Technological University",
