@@ -87,6 +87,9 @@
         font-weight: 400;
         white-space: nowrap;
       }
+      .role-head .link {
+        font-weight: 400;
+      }
       .company {
         font-style: italic;
         color: #333;
@@ -176,6 +179,22 @@
           <li>Integrated Apache Kafka events between services, cutting data-sync delays from minutes to seconds.</li>
           <li>Secured role-based APIs with JWT and Spring Security across five microservices.</li>
           <li>Reached 94%+ unit-test coverage with JUnit and Mockito, and added SonarQube quality checks.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Open-source project</h2>
+      <div class="role">
+        <div class="role-head">
+          <span>order-saga <span class="link">· <a href="https://github.com/Om781/order-saga">github.com/Om781/order-saga</a></span></span>
+          <span class="dates">Dec 2026</span>
+        </div>
+        <div class="company">Java 25, Spring Boot 4, Apache Kafka, Keycloak, PostgreSQL, Testcontainers, Docker Compose, GitHub Actions</div>
+        <ul>
+          <li>Order and inventory microservices kept consistent by a choreographed saga on Kafka. A transactional outbox and idempotent consumers mean no event is lost or applied twice, even with Kafka down.</li>
+          <li>Secured with Keycloak: a gateway acting as a backend for frontend (authorisation code + PKCE, tokens kept on the server, CSRF protection), and client-credentials tokens between services, checked for audience and role.</li>
+          <li>109 tests, including Testcontainers integration tests against real PostgreSQL, Kafka and Keycloak. CI also starts the full stack in Docker Compose and runs an end-to-end test through the gateway.</li>
         </ul>
       </div>
     </section>
