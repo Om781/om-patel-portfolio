@@ -126,9 +126,9 @@
       <ul class="skills">
         <li><strong>Backend:</strong> Java (8+), Spring Boot, Spring Security, Spring MVC, Spring Data JPA, Hibernate, REST APIs, microservices, multithreading</li>
         <li><strong>Identity and security:</strong> Keycloak, OAuth2 / OpenID Connect, JWT, role-based access control</li>
-        <li><strong>Cloud and DevOps:</strong> AWS (EC2, S3, RDS), AWS SDK v2, Docker, Kubernetes, Jenkins CI/CD, Maven, Git</li>
-        <li><strong>Data and messaging:</strong> MySQL, PostgreSQL, MongoDB, Apache Kafka, query optimisation, caching</li>
-        <li><strong>Quality:</strong> JUnit, Mockito, SonarQube, test-driven development, code review, Agile Scrum</li>
+        <li><strong>Cloud and DevOps:</strong> AWS (EC2, S3, RDS), AWS SDK v2, Docker, Kubernetes, Jenkins CI/CD, GitHub Actions, Maven, Git</li>
+        <li><strong>Data and messaging:</strong> MySQL, PostgreSQL, MongoDB, Apache Kafka, event-driven architecture (saga, transactional outbox), query optimisation, caching</li>
+        <li><strong>Quality:</strong> JUnit, Mockito, Testcontainers, SonarQube, test-driven development, code review, Agile Scrum</li>
       </ul>
     </section>
 
@@ -194,7 +194,7 @@
         <ul>
           <li>Order and inventory microservices kept consistent by a choreographed saga on Kafka. A transactional outbox and idempotent consumers mean no event is lost or applied twice, even with Kafka down.</li>
           <li>Secured with Keycloak: a gateway acting as a backend for frontend (authorisation code + PKCE, tokens kept on the server, CSRF protection), and client-credentials tokens between services, checked for audience and role.</li>
-          <li>109 tests, including Testcontainers integration tests against real PostgreSQL, Kafka and Keycloak. CI also starts the full stack in Docker Compose and runs an end-to-end test through the gateway.</li>
+          <li>110 tests, including Testcontainers integration tests against real PostgreSQL, Kafka and Keycloak. CI also starts the full stack in Docker Compose and runs an end-to-end test through the gateway.</li>
         </ul>
       </div>
     </section>
