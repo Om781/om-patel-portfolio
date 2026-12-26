@@ -304,7 +304,7 @@ export const openSource = [
       "Transactional outbox: no lost events, and orders are still accepted while Kafka is down",
       "Idempotent consumers, retries with back-off and dead-letter topics",
       "Stock that can't go negative, even with 20 buyers racing for 5 units",
-      "109 tests against real PostgreSQL, Kafka and Keycloak (Testcontainers); CI runs the whole stack"
+      "110 tests, 47 of them against real PostgreSQL, Kafka or Keycloak (Testcontainers); CI runs the whole stack"
     ],
     tags: ["Java 25", "Spring Boot 4", "Apache Kafka", "Keycloak", "PostgreSQL", "Testcontainers", "Docker"],
     metric: "v1.0.0 · MIT"
