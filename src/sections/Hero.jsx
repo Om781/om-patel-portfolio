@@ -31,6 +31,7 @@ export default function Hero() {
           </Reveal>
 
           <h1 className="hero-title">
+            <span className="hero-name">{profile.name}</span>
             <DecryptText as="span" text={profile.roleWords[0]} className="hero-line" />
             <DecryptText
               as="span"
