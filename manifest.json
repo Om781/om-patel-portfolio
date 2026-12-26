@@ -1,0 +1,26 @@
+{
+  "short_name": "Om Patel",
+  "name": "Om Patel — Senior Software Engineer",
+  "description": "Senior Software Engineer building Java and Spring Boot microservices on AWS.",
+  "icons": [
+    {
+      "src": "/om-patel-portfolio/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/om-patel-portfolio/android-chrome-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/om-patel-portfolio/android-chrome-384x384.png",
+      "type": "image/png",
+      "sizes": "384x384"
+    }
+  ],
+  "start_url": "/om-patel-portfolio/",
+  "display": "standalone",
+  "theme_color": "#070A0F",
+  "background_color": "#070A0F"
+}
